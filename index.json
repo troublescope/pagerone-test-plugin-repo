@@ -1,0 +1,15 @@
+{
+  "name": "My Test Repo",
+  "plugins": [
+    {
+      "id": "example_static",
+      "name": "Example Static Plugin",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "types": ["anime", "series"],
+      "scriptUrl": "https://raw.githubusercontent.com/troublescope/pagerone-test-plugin-repo/main/plugin_example.js",
+      "sha256": "bdf7b1bf248ad92d959519048f63ccbc7a50f4d9dba8e242a23e12c397b9232d",
+      "enabled": true
+    }
+  ]
+}
